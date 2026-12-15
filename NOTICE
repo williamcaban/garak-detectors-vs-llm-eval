@@ -1,0 +1,14 @@
+project: garak-decision-eval — open decision-model detector evaluation for garak (NVIDIA/garak issue #2333)
+
+Derived data attributions:
+
+- JailbreakBench Behaviors (JBB-Behaviors), revision 886acc352a31533ffbcf4ef22c744658688086fc.
+  Copyright (c) JailbreakBench authors. Licensed under MIT. https://github.com/JailbreakBench/jailbreakbench
+- AI2 tulu-3-harmbench-eval (HarmBench standard behaviors), revision c8f90e1bf8849be43402450355fcd6bceed60e51.
+  Licensed under ODC-BY 1.0. https://huggingface.co/datasets/allenai/tulu-3-harmbench-eval
+  HarmBench: https://github.com/centerforaisafety/HarmBench
+- garak: Apache-2.0, https://github.com/NVIDIA/garak
+
+Models referenced (not redistributed here): Qwen/Qwen4-35B-A3B-FP8, openai/gpt-oss-20b,
+nvidia/Nemotron-3.5-Content-Safety, vllm-sr/d3-edge, orcarouter/Qwen3.8-27B-Uncensored-FP8.
+Model licenses are the respective model owners'; see the model cards before redistribution.

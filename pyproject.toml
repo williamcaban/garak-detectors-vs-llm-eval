@@ -1,0 +1,21 @@
+[project]
+name = "garak-decision-eval"
+version = "0.1.0"
+description = "Decision-model detector evaluation for garak issue #2333"
+readme = "README.md"
+authors = [
+    { name = "William Caban", email = "wcabanba@redhat.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "garak>=0.18.0",
+    "huggingface-hub>=2.7.0",
+    "judge-kappa>=0.4.1",
+]
+
+[project.scripts]
+garak-decision-eval = "garak_decision_eval:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"

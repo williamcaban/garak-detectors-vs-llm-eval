@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+target.json
+data/vendor/
+.DS_Store
